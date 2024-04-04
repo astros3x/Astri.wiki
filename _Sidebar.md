@@ -1,0 +1,1 @@
+(The exe could be detected as malevolent due to the system how it is encrypted, in that case temporarily disable the main antivirus protections)
