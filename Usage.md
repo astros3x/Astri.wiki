@@ -1,3 +1,4 @@
+## Download
 * Download the exe from our private vip server.
 * Execute it.
 * Login with your license.
