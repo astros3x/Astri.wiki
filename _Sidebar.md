@@ -1,2 +1,2 @@
 - [Discord](discord.gg/GDMVrNF8Gr)
-- [Twitter / X](https://twitter.com/AstriInc)
+- [Twitter](https://twitter.com/AstriInc)
