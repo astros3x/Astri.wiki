@@ -42,3 +42,5 @@ Astri is a Multitool that provides many tools with different applications and it
 * Windows links
 * Miscellaneous links
 
+## Showcase
+Watch the showcase on youtube > [CLICK HERE](https://youtu.be/5Xs70xkVzXM)
